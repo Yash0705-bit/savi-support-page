@@ -1,0 +1,80 @@
+/* HeaderSupport.css */
+.support-header {
+  background: linear-gradient(135deg, #2980b9, #2c3e50);
+  color: white;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  z-index: 1; /* ensure header sits below the top buttons if needed */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+  position: relative; /* allow z-index to take effect */
+  z-index: 3; /* keep top controls above the header/card */
+}
+
+.support-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.support-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1;
+}
+
+.logo {
+  height: 40px;
+  margin-right: auto;
+}
+
+.login-btn {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 4; /* ensure button stays clickable above overlapping elements */
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: #2c3e50;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .support-header {
+    padding: 2rem 1rem;
+  }
+  
+  .support-header h1 {
+    font-size: 2rem;
+  }
+  
+  .support-header p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  
+  .login-btn {
+    padding: 0.5rem 1.2rem;
+  }
+}
